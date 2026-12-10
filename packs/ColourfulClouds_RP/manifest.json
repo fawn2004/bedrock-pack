@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Colourful Clouds",
+    "description": "Turns the clouds into lots of random colours.",
+    "uuid": "670b4377-9ed9-54b1-af90-7630b921585c",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "cb25d744-0a39-5638-aec2-25b70ff84067",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
