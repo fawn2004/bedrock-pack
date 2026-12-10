@@ -2,11 +2,11 @@
   "format_version": 2,
   "header": {
     "name": "Colourful Clouds",
-    "description": "Turns the clouds into lots of random colours.",
+    "description": "Puffy clouds in lots of soft random colours.",
     "uuid": "670b4377-9ed9-54b1-af90-7630b921585c",
     "version": [
       1,
-      0,
+      1,
       0
     ],
     "min_engine_version": [
@@ -21,7 +21,7 @@
       "uuid": "cb25d744-0a39-5638-aec2-25b70ff84067",
       "version": [
         1,
-        0,
+        1,
         0
       ]
     }

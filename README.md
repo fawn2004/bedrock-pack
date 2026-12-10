@@ -101,8 +101,8 @@ To add a material, add one line to `WOODS` or `STONES` in `tools/build.py`.
 
 # Colourful Clouds (Minecraft Bedrock resource pack)
 
-A separate, standalone resource pack that changes the sky's clouds into lots of colourful ones.
-Every cloud gets its own random bright colour (green, pink, orange, purple, yellow, ...).
+A separate, standalone resource pack that changes the sky's clouds into puffy, colourful ones.
+Each cloud is a lumpy cumulus shape with a lighter middle and softer edges, in its own random soft colour (pink, mint, lilac, peach, ...).
 
 ## Install
 Double-click `dist/ColourfulClouds.mcpack`, then turn it on under **Settings > Global Resources** (or in a world's Resource Packs).
